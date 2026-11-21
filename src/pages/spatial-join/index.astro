@@ -20,7 +20,7 @@ const filmExists = existsSync(filmPath);
 // The version changes with every render, so browsers never resume an old copy under the same URL.
 const filmSrc = filmExists ? `${base}spatial-join/film.mp4?v=${Math.floor(statSync(filmPath).mtimeMs / 1000)}` : null;
 ---
-<Base title={title} description={rule}>
+<Base title={title} description={rule} image="spatial-join/card.png">
   <PieceHeader slug="spatial-join" facts={['Pickups: Uber, September 2014', 'Zones: NYC TLC taxi zones', 'November 2026']} />
   <FilmSection
     src={filmSrc}

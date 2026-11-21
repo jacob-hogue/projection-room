@@ -20,7 +20,7 @@ const filmExists = existsSync(filmPath);
 // The version changes with every render, so browsers never resume an old copy under the same URL.
 const filmSrc = filmExists ? `${base}parcel-problem/film.mp4?v=${Math.floor(statSync(filmPath).mtimeMs / 1000)}` : null;
 ---
-<Base title={title} description={rule}>
+<Base title={title} description={rule} image="parcel-problem/card.png">
   <PieceHeader slug="parcel-problem" facts={['Example county, illustrative numbers', '48,212 parcels, 312 edited a day', 'November 2026']} />
   <FilmSection
     src={filmSrc}
